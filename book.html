@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Appointment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">BBC</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="book.html"><button>Book</button></a>
+    </div>
+  </nav>
+
+  <form id="reservationForm">
+    <h2>Book Your Appointment</h2>
+
+    <select name="service" id="service" required>
+      <option value="">Select Service</option>
+      <option value="Hair Styling">Hair Styling</option>
+      <option value="Nail Care">Nail Care</option>
+      <option value="Makeup">Makeup</option>
+      <option value="Skin Care">Skin Care</option>
+      <option value="Laser">Laser</option>
+    </select>
+
+    <input type="text" name="staff" id="staff" placeholder="Staff Name" required>
+
+    <input type="date" name="date" id="date" required>
+    <input type="time" name="time" id="time" required>
+    <input type="text" name="name" id="name" placeholder="Your Name" required>
+    <input type="tel" name="phone" id="phone" placeholder="Phone Number" required>
+
+    <button type="submit">Confirm Reservation</button>
+  </form>
+
+  <h3 style="text-align:center;margin-top:30px;">Your Reservations</h3>
+  <ul id="reservationList" style="max-width:600px;margin:20px auto;padding:0;list-style:none;"></ul>
+
+  <footer>
+    &copy; 2026 BBC Beauty Bar Concept
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
